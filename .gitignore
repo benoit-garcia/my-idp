@@ -1,0 +1,51 @@
+# Binaries
+bin/
+*.test
+*.out
+
+# Build work dir
+tmp/
+dist/
+build/
+
+# Go dependencies
+vendor/
+go.work
+go.work.sum
+
+# Local configuration files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Test coverage
+coverage.out
+coverage.html
+*.cover
+
+# Air (hot-reload)
+tmp/
+
+# Local db
+*.db
+*.sqlite
+*.sqlite3
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Secrets & keys
+*.pem
+*.key
+secrets/
